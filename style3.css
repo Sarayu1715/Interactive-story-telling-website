@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: black 
+}
+
+.container {
+    display: flex;
+    height: 100vh; 
+}
+
+.left-section {
+    width: 60%; 
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.left-section h1 {
+    color: white;
+    font-size: 50px;
+    line-height: 1.2;
+}
+
+.right-section {
+    width: 40%; 
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    
+}
+
+.right-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: black;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form label {
+    font-size: 1rem;
+    color: black;
+}
+
+form input {
+    height: 40px;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+form button {
+    height: 45px;
+    background-color: #ff4b5c; /* Pink button color */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #ff2a3a; /* Darker pink on hover */
+}

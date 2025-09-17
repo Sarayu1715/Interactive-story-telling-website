@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            /* background: linear-gradient(to right, #6a11cb, #2575fc); */
+            background: linear-gradient(to right, rgb(240, 238, 238), pink);
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .contact-container {
+            width: 80%;
+            max-width: 900px;
+            background-color: #fff;
+            color: #333;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+      
+        .contact-header {
+            background: linear-gradient(135deg, #ff4e50, #f9d423);
+            padding: 20px;
+            text-align: center;
+        }
+
+        .contact-header h1 {
+            margin: 0;
+            font-size: 2em;
+            color: #fff;
+        }
+
+      
+        .contact-form-section {
+            padding: 30px;
+        }
+
+        .contact-form-section h2 {
+            text-align: center;
+            color: #6a11cb;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .contact-form label {
+            font-size: 0.9em;
+            color: #333;
+        }
+
+        .contact-form input, 
+        .contact-form textarea {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+
+        .contact-form textarea {
+            resize: none;
+            height: 100px;
+        }
+
+        .contact-form button {
+            padding: 12px;
+            background: #6a11cb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background: #2575fc;
+        }
+
+      
+        .contact-footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9em;
+            background-color: #f0f0f0;
+            color: #666;
+        }
+
+        .contact-footer a {
+            color: #6a11cb;
+            text-decoration: none;
+        }
+
+        .contact-footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="contact-container">
+      
+        <div class="contact-header">
+            <h1>Contact Us</h1>
+            <p>We’d love to hear from you! Whether you have feedback, questions, or just want to chat about stories, feel free to reach out.</p>
+        </div>
+
+        
+        <div class="contact-form-section">
+            <h2>Get in Touch</h2>
+            <form class="contact-form" action="#" method="post">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" placeholder="Type your message here" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+
+        <div class="contact-footer">
+            <p>Looking for something else? Visit our <a href="index.html">Home</a></p>
+        </div>
+    </div>
+</body>
+</html>

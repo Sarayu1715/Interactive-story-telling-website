@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style2.css">
+    <script>
+        function redirectToHome(event) {
+            event.preventDefault(); 
+            window.location.href = "index.html"; 
+        }
+    </script>
+</head>
+<body>
+    <h1 style="font-size: 50px; font-family: 'Courier New', Courier, monospace; text-align: left;">Welcome to Interactive Storytelling</h1>
+    <div class="login-container">
+        <h2>Login</h2>
+        <form id="login-form" action="#" method="post" onsubmit="redirectToHome(event)">
+            <label for="name">User Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="username">Password:</label>
+            <input type="password" id="username" name="username" required> 
+
+            <button type="submit">Sign In</button>
+        </form>
+    </div>
+</body>
+</html>

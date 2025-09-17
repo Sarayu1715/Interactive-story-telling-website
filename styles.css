@@ -1,0 +1,134 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-image: url('picture2.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 130%;
+    margin: 20px; 
+    padding: 20px;
+    text-align: center;
+    color: #333;
+    line-height: 1.6;
+}
+
+.background{
+    
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    height: 100vh;
+    
+    margin: 0;
+}
+.ground{
+    background-size: cover; 
+    background-position:center;
+    position:relative;
+    width: 100%;
+    height:400vh;
+}
+.header-box {
+    width: 60%;  
+    height: 80px; 
+    margin: auto; 
+    background: linear-gradient(to right, deeppink , blue );
+    color: white;
+    text-align: center;
+    padding: 30px;  
+    
+}
+
+h1 {
+    font-size: 40px;
+}
+
+
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+#story-container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 60px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: black;
+}
+
+h2 {
+    color: darkblue;
+    font-size: 25px;
+}
+
+/* Button Styles */
+button {
+    background-color: #6a11cb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 20px 25px;
+    margin: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #2575fc;
+    transform: scale(1.05);
+}
+
+
+.footer-box {
+    position: absolute; 
+    bottom: 0; 
+    width: 200px; 
+    text-align: center;
+    height: 50px; 
+    margin: 0 auto; 
+    padding: 10px;
+   
+    display: flex; 
+    
+}
+
+
+.navbar {
+    background-color: purple;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-grow: 1;
+    justify-content: flex-start;
+}
+
+.nav-links li {
+    padding: 14px 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.nav-links a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+
